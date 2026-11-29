@@ -1,5 +1,9 @@
 # Rubik's Cube Solver — 6-Probe Kociemba Two-Phase (Account 1, @idin-keren)
 
+[![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![Rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/idinlabs-dev/makefun-rubiks-solver-kociemba/rank.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![Reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/idinlabs-dev/makefun-rubiks-solver-kociemba/reward.svg)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+
 [![make.fun — rubiks-cube-solver-01-run-20261129](https://img.shields.io/badge/make.fun-rubiks--cube--solver--01--run--20261129-00F0FF)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129)
 [![Prize — $175](https://img.shields.io/badge/prize-%24175-10B981)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129)
 [![Deadline — 2 Dec 2026](https://img.shields.io/badge/deadline-2_Dec_2026_19%3A00_WIB-FF6B35)](https://make.fun/competitions/rubiks-cube-solver-01-run-20261129)
